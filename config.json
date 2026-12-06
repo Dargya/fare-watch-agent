@@ -1,0 +1,35 @@
+{
+  "github_username": "Dargya",
+
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+
+  "duration_days": 5,
+  "schedule_hours": 2,
+  "display_utc_offset_minutes": 330,
+  "display_timezone_label": "IST",
+  "daily_summary_utc_hour": 3,
+
+  "budget": {
+    "total_lookups": 240,
+    "serpapi_reserve": 10,
+    "max_lookups_per_run": 10,
+    "max_llm_calls_per_run": 8,
+    "max_alerts_per_run": 3,
+    "realert_drop_usd": 25
+  },
+
+  "trip": {
+    "origin": "BOM",
+    "currency": "USD",
+    "adults": 1,
+    "travel_class": 1
+  },
+
+  "watches": [
+    { "route": "BOM-JFK", "destination": "JFK", "target_usd": 1000 },
+    { "route": "BOM-PHL", "destination": "PHL", "target_usd": 1200 }
+  ],
+
+  "dates": ["2027-01-10", "2027-01-11"]
+}
