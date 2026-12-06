@@ -1,0 +1,16 @@
+[
+  {
+    "time_utc": "2026-12-06T06:44:37Z",
+    "route": "BOM-JFK",
+    "date": "2027-01-11",
+    "price_usd": 781.0,
+    "issue_url": "https://github.com/Dargya/fare-watch-agent/issues/1"
+  },
+  {
+    "time_utc": "2026-12-06T06:44:38Z",
+    "route": "BOM-PHL",
+    "date": "2027-01-11",
+    "price_usd": 954.0,
+    "issue_url": "https://github.com/Dargya/fare-watch-agent/issues/2"
+  }
+]
