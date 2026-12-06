@@ -12,5 +12,12 @@
     "date": "2027-01-11",
     "price_usd": 954.0,
     "issue_url": "https://github.com/Dargya/fare-watch-agent/issues/2"
+  },
+  {
+    "time_utc": "2026-12-06T16:53:05Z",
+    "route": "BOM-PHL",
+    "date": "2027-01-10",
+    "price_usd": 1055.0,
+    "issue_url": "https://github.com/Dargya/fare-watch-agent/issues/4"
   }
 ]
