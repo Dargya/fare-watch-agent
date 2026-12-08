@@ -11,3 +11,5 @@ timestamp_utc,route,date,price_usd,target_usd,airline,stops,booking_url
 2026-12-07T08:02:12Z,BOM-PHL,2027-01-11,925.0,1200.0,KLM + Delta,2,https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQk9NcgcIARIDUEhMQAFIAXABmAEC&tfu=EgIIAQ
 2026-12-07T21:50:53Z,BOM-JFK,2027-01-11,755.0,1000.0,Etihad,1,https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQk9NcgcIARIDSkZLQAFIAXABmAEC&tfu=EgIIAQ
 2026-12-07T21:51:01Z,BOM-PHL,2027-01-11,925.0,1200.0,KLM + Delta,2,https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQk9NcgcIARIDUEhMQAFIAXABmAEC&tfu=EgIIAQ
+2026-12-08T07:40:38Z,BOM-JFK,2027-01-11,756.0,1000.0,Etihad,1,https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQk9NcgcIARIDSkZLQAFIAXABmAEC&tfu=EgIIAQ
+2026-12-08T07:41:02Z,BOM-PHL,2027-01-11,925.0,1200.0,KLM + Delta,2,https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDQk9NcgcIARIDUEhMQAFIAXABmAEC&tfu=EgIIAQ
