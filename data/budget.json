@@ -1,9 +1,9 @@
 {
   "first_run_utc": "2026-12-06T06:44:04Z",
-  "lookups_used": 28,
-  "runs": 7,
-  "last_daily_summary_date": "2026-12-08",
+  "lookups_used": 32,
+  "runs": 8,
+  "last_daily_summary_date": "2026-12-09",
   "daily_issue_number": 3,
   "finished": false,
-  "serpapi_searches_left": 226
+  "serpapi_searches_left": 222
 }
