@@ -4,6 +4,6 @@
   "runs": 10,
   "last_daily_summary_date": "2026-12-10",
   "daily_issue_number": 3,
-  "finished": false,
+  "finished": true,
   "serpapi_searches_left": 214
 }
